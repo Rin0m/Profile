@@ -6,7 +6,7 @@
 
   
 Thanks for taking the time to check out my profile!
-I’m a fan of Python, JavaScript and HTML. Beyond the technical side, I love spending time observing and cultivating new ideas for what's missing in the market. Think of me as a treasure hunter 🗺️ on a quest!
+I’m a fan of Java, JavaScript and HTML. Beyond the technical side, I love spending time observing and cultivating new ideas for what's missing in the market. Think of me as a treasure hunter 🗺️ on a quest!
 Feel free to explore my repositories 🔍, and don't hesitate to reach out if you want to connect or collaborate 🤝!<br><br>
 
 ## Languages & Platforms</br>
