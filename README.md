@@ -10,7 +10,7 @@ I’m a fan of Java, JavaScript and HTML. Beyond the technical side, I love spen
 Feel free to explore my repositories 🔍, and don't hesitate to reach out if you want to connect or collaborate 🤝!<br><br>
 
 ## Languages & Platforms</br>
-[![My Skills](https://skillicons.dev/icons?i=java,vscode,github,)](https://skillicons.dev)<br>
+[![My Skills](https://skillicons.dev/icons?i=java,idea,github,)](https://skillicons.dev)<br>
 <br>
 
 ## Examples of Work
